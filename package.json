@@ -1,0 +1,12 @@
+{
+  "name": "memedrop-relay",
+  "version": "1.0.0",
+  "description": "Serveur relais WebSocket pour MemeDrop-clone",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
